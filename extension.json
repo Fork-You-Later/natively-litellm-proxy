@@ -1,0 +1,18 @@
+{
+  "id": "litellm-proxy",
+  "name": "LiteLLM Proxy",
+  "version": "0.1.0",
+  "apiVersion": "1",
+  "type": "llm-provider",
+  "entrypoint": "dist/index.js",
+  "author": "Natively community",
+  "homepage": "https://github.com/Natively-AI-assistant/natively-litellm-proxy",
+  "engines": { "natively": ">=3.3.1" },
+  "permissions": ["network.localhost"],
+  "models": [],
+  "config": {
+    "baseUrl": "http://127.0.0.1:4000/v1",
+    "apiKey": "",
+    "models": ["gpt-4o-mini", "llama-3.1-8b-instruct"]
+  }
+}
